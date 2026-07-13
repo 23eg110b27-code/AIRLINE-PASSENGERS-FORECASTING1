@@ -1,0 +1,6 @@
+Airline Passenger Forecasting
+============================
+
+MAE  : 45.3804
+MSE  : 3429.4690
+RMSE : 58.5617
